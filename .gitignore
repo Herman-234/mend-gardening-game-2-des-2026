@@ -4,3 +4,6 @@ kit.download
 kit.headers
 out/
 shots.mjs
+submit/
+muse-usage.jsonl
+comp.json

@@ -1,0 +1,12 @@
+Bangun entry make.fun: kompetisi best-gardening-game-20261201-2200 ($100, TUTUP 3 Des 05:00 WIB, baru buka 2 Des 05:00 WIB — build HANYA boleh dari kit yang berlaku sesudah buka).
+
+Langkah:
+1. Ambil kit: GET https://make.fun/api/competitions/best-gardening-game-20261201-2200/kit (atau https://make.fun/c/best-gardening-game-20261201-2200/kit kalau endpoint API hanya mengembalikan manifest). Baca RULES.txt + readme_template-nya SAMPAI HABIS.
+2. Workdir: ~/workspace/makefun-best-gardening-game-20261201-2200/. Repo GitHub BARU di bawah Herman-234.
+3. Bangun game berkebun yang bisa dimainkan (HTML/JS atau Python — ikut kit): judul HARUS memuat ≥3 hitungan konten (jumlah tanaman/level/fitur); lantai konten ≥15 item, ≥5 karakter/tanaman dengan cerita/fungsi, ≥15 upgrade/fitur; setting satu hook yang tidak generik. Pot $100 → rencanakan v1 sekarang + iterasi v2 sebelum deadline, jangan one-shot.
+4. README: 3 badge dengan NAMA REPO YANG PERSIS (copy EXACT badge lines dari readme_template kit) + link bounty https://make.fun/bounty/best-gardening-game-20261201-2200. LICENSE MIT dengan baris SPDX. About repo + topics: makefun.
+5. Aturan pemenang (wajib): dossier target ≥1 MB; main.py/entrypoint ditulis dari ≥2 write/edit message; entrypoint berisi baris yang KAMU tulis sendiri, bukan salinan verbatim starter kit. Uji mainkan sampai tidak error; screenshot gameplay asli (bukan mockup).
+6. JANGAN bundle, JANGAN submit — parent yang bundle + submit via CLI. JANGAN letakkan kit di /tmp.
+7. Budget MAKS 20 tool call, sesi TIDAK BOLEH compact. Kalau kena execution-risk flag dan tidak bisa commit/push, laporkan apa yang sudah selesai + file mana saja — jangan akali.
+
+Lapor kembali: path workdir, URL repo, commit SHA, hasil uji main, dan ukuran dossier.
